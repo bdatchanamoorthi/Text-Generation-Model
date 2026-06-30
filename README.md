@@ -36,7 +36,7 @@ The application accepts a topic or prompt from the user and generates meaningful
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/gpt2-text-generation.git
+git clone https://github.com/bdatchanamoorthi/gpt2-text-generation.git
 ```
 
 2. Navigate to the project folder:
